@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IT Компания — одностраничный сайт</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="#hero">
+      <svg class="logo-svg" width="120" height="40" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="logoGrad" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#ffd98a"/>
+            <stop offset="1" stop-color="#c79a00"/>
+          </linearGradient>
+        </defs>
+        <!-- IT -->
+        <path d="M10 8h10v5h-3v20h-4V13h-3V8z" fill="currentColor"/>
+        <path d="M25 8h10v5h-3v20h-4V13h-3V8z" fill="currentColor"/>
+        <!-- Co -->
+        <path d="M45 15c4.5 0 8 3.5 8 8s-3.5 8-8 8-8-3.5-8-8 3.5-8 8-8zm0 3c-2.8 0-5 2.2-5 5s2.2 5 5 5 5-2.2 5-5-2.2-5-5-5z" fill="url(#logoGrad)"/>
+        <!-- Dot -->
+        <circle cx="60" cy="23" r="4" fill="url(#logoGrad)"/>
+      </svg>
+    </a>
+    <button id="nav-toggle" aria-label="Toggle navigation">☰</button>
+    <nav id="nav">
+      <a href="#services">Услуги</a>
+      <a href="#projects">Проекты</a>
+      <a href="#testimonials">Отзывы</a>
+      <a href="#about">О нас</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section id="hero" class="hero">
+    <div class="container hero-row">
+      <div class="hero-content">
+        <h1>Разработка решений для бизнеса</h1>
+        <p>Мы создаём веб, мобильные и облачные продукты, которые ускоряют рост и упрощают работу.</p>
+        <a class="btn" href="#contact">Связаться</a>
+      </div>
+      <div class="hero-illustration" aria-hidden="true">
+        <!-- SVG illustration -->
+        <svg role="img" aria-label="Офис ITCo" viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="officeGrad" x1="0" x2="1">
+              <stop offset="0" stop-color="#ffd98a" stop-opacity="0.25"/>
+              <stop offset="1" stop-color="#b8860b" stop-opacity="0.18"/>
+            </linearGradient>
+            <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="10" result="b"/>
+              <feBlend in="SourceGraphic" in2="b"/>
+            </filter>
+          </defs>
+          <rect width="100%" height="100%" rx="14" fill="url(#officeGrad)"/>
+          <g transform="translate(60,60)" filter="url(#soft)">
+            <rect x="0" y="50" width="160" height="270" rx="10" fill="#3a2c00"/>
+            <rect x="200" y="0" width="260" height="340" rx="10" fill="#4a3600"/>
+            <g fill="#fff6d9" opacity="0.95">
+              <rect x="20" y="86" width="36" height="26" rx="4"/>
+              <rect x="66" y="86" width="36" height="26" rx="4"/>
+              <rect x="112" y="86" width="36" height="26" rx="4"/>
+              <rect x="220" y="36" width="36" height="26" rx="4"/>
+              <rect x="268" y="36" width="36" height="26" rx="4"/>
+              <rect x="316" y="36" width="36" height="26" rx="4"/>
+            </g>
+            <circle cx="420" cy="280" r="36" fill="#ffd98a" opacity="0.08"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <h2>Услуги</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Веб-разработка</h3>
+          <p>Современные SPA и корпоративные порталы.</p>
+        </div>
+        <div class="card">
+          <h3>Мобильные приложения</h3>
+          <p>iOS и Android — натив и кроссплатформа.</p>
+        </div>
+        <div class="card">
+          <h3>Облачные решения</h3>
+          <p>Архитектура, деплой и поддержка в облаке.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Наши проекты</h2>
+      <div class="projects-grid">
+        <article class="project card">
+          <svg class="project-img" viewBox="0 0 600 360" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs><linearGradient id="gData" x1="0" x2="1"><stop offset="0" stop-color="#fff1cc"/><stop offset="1" stop-color="#d4a500"/></linearGradient></defs>
+            <rect width="100%" height="100%" rx="10" fill="#2f2308"/>
+            <g transform="translate(40,40)" stroke="url(#gData)" stroke-width="16" stroke-linecap="round" fill="none">
+              <polyline points="0 220 70 150 140 190 210 110 280 150 350 90" />
+            </g>
+            <text x="28" y="320" fill="#f3e8b8" font-size="18">DataPulse — аналитика</text>
+          </svg>
+          <h3>DataPulse</h3>
+          <p>Платформа аналитики: сбор, обработка и визуализация больших данных.</p>
+          <button class="modules-toggle" data-target="m1" aria-expanded="false">Модули ▼</button>
+          <ul id="m1" class="modules-list" hidden>
+            <li>Ingest — сбор данных</li>
+            <li>ETL — обработка и трансформации</li>
+            <li>Dash — визуализация и отчёты</li>
+          </ul>
+        </article>
+
+        <article class="project card">
+          <svg class="project-img" viewBox="0 0 600 360" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs><linearGradient id="gMarket" x1="0" x2="1"><stop offset="0" stop-color="#fff2d6"/><stop offset="1" stop-color="#c28900"/></linearGradient></defs>
+            <rect width="100%" height="100%" rx="10" fill="#2f2308"/>
+            <g transform="translate(110,70)" stroke="url(#gMarket)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <rect x="20" y="30" width="220" height="140" rx="12"/>
+              <path d="M80 30 C80 6 180 6 260 30" />
+            </g>
+            <text x="28" y="320" fill="#f3e8b8" font-size="18">MarketFlex — мобильный маркетплейс</text>
+          </svg>
+          <h3>MarketFlex</h3>
+          <p>Мобильный маркетплейс: удобный каталог, оплата и личный кабинет продавца.</p>
+          <button class="modules-toggle" data-target="m2" aria-expanded="false">Модули ▼</button>
+          <ul id="m2" class="modules-list" hidden>
+            <li>Каталог и поиск</li>
+            <li>Оплата и безопасность</li>
+            <li>Панель продавца</li>
+          </ul>
+        </article>
+
+        <article class="project card">
+          <svg class="project-img" viewBox="0 0 600 360" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs><linearGradient id="gCRM" x1="0" x2="1"><stop offset="0" stop-color="#fff6d9"/><stop offset="1" stop-color="#b8860b"/></linearGradient></defs>
+            <rect width="100%" height="100%" rx="10" fill="#2f2308"/>
+            <g transform="translate(80,60)" stroke="url(#gCRM)" stroke-width="10" stroke-linecap="round" fill="none">
+              <circle cx="120" cy="72" r="36" />
+              <circle cx="40" cy="72" r="26" />
+              <circle cx="200" cy="72" r="26" />
+              <path d="M20 150 C20 120 240 120 240 150" />
+            </g>
+            <text x="28" y="320" fill="#f3e8b8" font-size="18">SalesHub — облачная CRM</text>
+          </svg>
+          <h3>SalesHub</h3>
+          <p>SaaS CRM: управление контактами, автоматизация продаж и отчёты.</p>
+          <button class="modules-toggle" data-target="m3" aria-expanded="false">Модули ▼</button>
+          <ul id="m3" class="modules-list" hidden>
+            <li>Контакты и воронки</li>
+            <li>Автоматизация продаж</li>
+            <li>Отчёты и интеграции</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <h2>Отзывы наших клиентов</h2>
+      <div class="testimonials">
+        <blockquote class="testimonial card">
+          <div class="t-head">
+            <div class="avatar" aria-hidden="true">AB</div>
+            <div>
+              <strong>Алексей Б.</strong>
+              <div class="t-company">CEO, RetailPro</div>
+            </div>
+            <div class="t-rating" aria-hidden="true">★★★★★</div>
+          </div>
+          <p>ITCo быстро интегрировала DataPulse в нашу инфраструктуру — показатели конверсии выросли на 23%. Работа выполнена в срок и с отличным качеством.</p>
+        </blockquote>
+
+        <blockquote class="testimonial card">
+          <div class="t-head">
+            <div class="avatar" aria-hidden="true">MK</div>
+            <div>
+              <strong>Марина К.</strong>
+              <div class="t-company">Маркетолог, ShopNow</div>
+            </div>
+            <div class="t-rating" aria-hidden="true">★★★★★</div>
+          </div>
+          <p>MarketFlex помог нам быстро запустить мобильный канал продаж. Поддержка и правки были профессиональны и оперативны.</p>
+        </blockquote>
+
+        <blockquote class="testimonial card">
+          <div class="t-head">
+            <div class="avatar" aria-hidden="true">SV</div>
+            <div>
+              <strong>Сергей В.</strong>
+              <div class="t-company">Директор по продажам, StartCorp</div>
+            </div>
+            <div class="t-rating" aria-hidden="true">★★★★☆</div>
+          </div>
+          <p>SalesHub дал нам прозрачные воронки и автоматизацию задач — команда стала закрывать сделки быстрее. Рекомендую.</p>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>О нас</h2>
+      <p><strong>ITCo</strong> — команда инженеров, дизайнеров и продукт-менеджеров с опытом создания B2B и B2C продуктов. Мы специализируемся на полном цикле разработки: от исследования и архитектуры до поддержки в продакшене.</p>
+
+      <div class="about-grid">
+        <div>
+          <h4>Наши ценности</h4>
+          <ul>
+            <li>Качество и надёжность</li>
+            <li>Прозрачность в коммуникациях</li>
+            <li>Фокус на результат и срок</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Технологии</h4>
+          <p>React / Vue, Node.js, Python, Kubernetes, AWS / GCP, CI/CD, PostgreSQL, Elastic.</p>
+        </div>
+
+        <div>
+          <h4>Команда</h4>
+          <p>Мы — 25+ специалистов: backend, frontend, мобильные разработчики, DevOps, QA и дизайнеры. Работали с ритейлом, финтехом и SaaS-проектами.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Контакты</h2>
+      <form id="contact-form" class="contact-form" novalidate>
+        <input type="text" name="name" placeholder="Имя" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <textarea name="message" rows="4" placeholder="Сообщение" required></textarea>
+        <button class="btn" type="submit">Отправить</button>
+        <p id="form-msg" class="form-msg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2025 ITCo — все права защищены</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
